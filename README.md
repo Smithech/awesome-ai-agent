@@ -29,6 +29,7 @@
     - [Huggin Face](#huggin-face)
     - [LangChain](#langchain)
     - [Microsoft](#microsoft)
+    - [Chinese](#chinese)
 
 
 ## Cloud Platforms for Agents
@@ -148,6 +149,9 @@
 - [MCP for Beginners](https://github.com/microsoft/mcp-for-beginners/) - Learn MCP with Hands-on Code Examples in C#, Java, JavaScript, Rust, Python, and TypeScript.
 - [Python + Agentes: Creando agentes y flujos de IA](https://developer.microsoft.com/es-es/reactor/series/s-1633/) - \[Spanish version] A series that explores the foundational concepts behind building AI agents in Python using the Microsoft Agent Framework.
 - [Python + Agents: Building AI agents and workflows](https://developer.microsoft.com/es-es/reactor/series/s-1631/) - \[English version] A series that explores the foundational concepts behind building AI agents in Python using the Microsoft Agent Framework.
+
+### Chinese
+- [AI全书 AI Agent 专题](https://aibook.ren/categories/ai-agent) - Chinese AI Agent and MCP learning guide.
 
 
 ## Contributing
