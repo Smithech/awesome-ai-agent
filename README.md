@@ -96,6 +96,7 @@
 - [LM Studio](https://lmstudio.ai/) - Desktop interface for discovering, running, and interacting with local language models.
 - [MLX LM](https://github.com/ml-explore/mlx-lm) - Python library for inference and fine-tuning of language models on Apple Silicon using MLX.
 - [Ollama](https://ollama.com/) - Tool for running and managing language models locally with a simplified CLI and API.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 - [SGLang](https://github.com/sgl-project/sglang) - High-performance framework for serving language and multimodal models.
 - [Unsloth](https://unsloth.ai/) - Toolkit for running and fine-tuning models locally, with support for offline environments. 
 - [vLLM](https://vllm.ai/) - Inference and serving engine optimized for throughput and memory efficiency in LLM workloads.
